@@ -8,5 +8,6 @@ module Fontes {
 
     exports aulas.aula14.exemplo01;
     exports aulas.aula14.exemplo02;
+    exports aulas.aula15.exemplo04;
 
 }
