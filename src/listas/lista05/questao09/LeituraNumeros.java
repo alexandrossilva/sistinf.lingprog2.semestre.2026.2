@@ -1,9 +1,13 @@
 package listas.lista05.questao09;
 
-import java.io.*;
+import java.io.FileReader;
+import java.io.BufferedReader;
+import java.io.PrintWriter;
+import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.util.ArrayList;
 
-public class LeituraEscritaNumeros {
+public class LeituraNumeros {
 
     public static final String ARQ_NUMEROS   = "src/listas/lista05/questao09/numeros.txt";
     public static final String ARQ_POSITIVOS = "src/listas/lista05/questao09/positivos.txt";

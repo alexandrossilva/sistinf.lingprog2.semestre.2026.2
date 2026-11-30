@@ -12,7 +12,7 @@ public class MediaFinalDiscentes {
     public static final String ARQ_DISCENTES = "src/listas/lista05/questao07/discentes.txt";
 
     public static void main(String[] args) {
-        // instanciação de listas, inicializamente vazias, de nomes de discentes e respectivas notas
+        // instanciação de listas, inicialmente vazias, de nomes de discentes e respectivas notas
         List<String> discentes 	 	= new ArrayList<String>();
         List<Double> mediasFinais	= new ArrayList<Double>();
 

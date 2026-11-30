@@ -7,7 +7,7 @@ public class Programa {
     static void main(String[] args) {
         FileWriter fw = null;
         BufferedReader br = null;
-        String caminhoArquivo = "src/temp/listas/lista06/questao01/dados.txt";
+        String caminhoArquivo = "src/listas/lista06/questao01/dados.txt";
 
         try {
             fw = new FileWriter(caminhoArquivo);

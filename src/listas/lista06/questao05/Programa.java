@@ -11,7 +11,7 @@ public class Programa {
     static void main(String[] args) {
         ArrayList<Integer> numeros = new ArrayList<Integer>();
         BufferedReader br = null;
-        String caminhoArquivo = "src/temp/listas/lista06/questao05/numeros.txt";
+        String caminhoArquivo = "src/listas/lista06/questao05/numeros.txt";
 
         try {
             br = new BufferedReader(new FileReader(caminhoArquivo));
